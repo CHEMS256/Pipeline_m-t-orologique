@@ -7,7 +7,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-API-009688)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B)
 
-**P28 – Pipeline météorologique** est un projet de conception et de développement d'une chaîne complète d'intégration et d'analyse de données météorologiques. Il permet de générer, nettoyer, transformer et stocker des mesures météorologiques dans une base de données NoSQL **Apache Cassandra**.
+**Pipeline météorologique** est un projet de conception et de développement d'une chaîne complète d'intégration et d'analyse de données météorologiques. Il permet de générer, nettoyer, transformer et stocker des mesures météorologiques dans une base de données NoSQL **Apache Cassandra**.
 
 Le projet propose également une API REST développée avec **FastAPI** et un tableau de bord interactif réalisé avec **Streamlit**, permettant de consulter les mesures, visualiser les indicateurs météorologiques, afficher les stations sur une carte et détecter les anomalies.
 
